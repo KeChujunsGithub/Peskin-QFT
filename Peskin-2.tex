@@ -1,0 +1,300 @@
+\section{K-G场}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{场观点的必要性}
+
+
+因果性
+
+
+1.
+当考虑非相对论效应
+\begin{equation}
+    E=\frac{\mathbf{p}^2}{2m}
+\end{equation}
+则时间演化算符为
+\begin{equation}
+    \begin{aligned}
+        U(t)&=\langle \mathbf{x}|e^{-i\frac{\hat{\mathbf{p}}^2}{2m}t}|\mathbf{x}_0\rangle 
+\\
+&=\langle \mathbf{x}|e^{-\frac{it}{2m}\hat{\mathbf{p}}^2}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}\langle \mathbf{x}|e^{-\frac{it}{2m}\hat{\mathbf{p}}^2}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}\langle \mathbf{x}|e^{-\frac{it}{2m}\mathbf{p}^2}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2}\langle \mathbf{x}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2}\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{i\mathbf{p}\cdot \mathbf{x}}\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{-i\mathbf{p}\cdot \mathbf{x}_0}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2}e^{i\mathbf{p}\cdot \left( \mathbf{x}-\mathbf{x}_0 \right)}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2+i\left( \mathbf{x}-\mathbf{x}_0 \right) \cdot \mathbf{p}}
+\\
+&=\left( \frac{m}{2\pi it} \right) ^{\frac{3}{2}}e^{\frac{im}{2t}\left( \mathbf{x}-\mathbf{x}_0 \right) ^2}
+    \end{aligned}
+\end{equation}
+其中
+\begin{equation}
+    e^{-\frac{it}{2m}\hat{\mathbf{p}}^2}|\mathbf{p}\rangle =e^{-\frac{it}{2m}\mathbf{p}^2}|\mathbf{p}\rangle 
+\end{equation}
+高斯积分
+\begin{equation}
+    \begin{aligned}
+        \int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2+i\left( \mathbf{x}-\mathbf{x}_0 \right) \cdot \mathbf{p}}&=\int\limits_{-\infty}^{\infty}{\mathrm{d}p_x\mathrm{d}p_y\mathrm{d}p_z}e^{-\frac{it}{2m}\left( p_{x}^{2}+p_{y}^{2}+p_{z}^{2} \right) +i\left[ \left( x-x_0 \right) p_x+\left( y-y_0 \right) p_y+\left( z-z_0 \right) p_z \right]}
+\\
+&=\int_{-\infty}^{\infty}{dp_x}e^{-\frac{it}{2m}p_{x}^{2}+i\left( x-x_0 \right) p_x}\int_{-\infty}^{\infty}{dp_y}e^{-\frac{it}{2m}p_{y}^{2}+i\left( y-y_0 \right) p_y}\int_{-\infty}^{\infty}{dp_z}e^{-\frac{it}{2m}p_{z}^{2}+i\left( z-z_0 \right) p_z}=\prod_{i=1}^3{\int_{-\infty}^{\infty}{dp_i}}e^{-\frac{it}{2m}p_{i}^{2}+i\left( \mathbf{x}-\mathbf{x}_0 \right) _ip_i}
+\\
+&=\sqrt{\frac{2m\pi}{it}}e^{\frac{im\left( x-x_0 \right) ^2}{2t}}\sqrt{\frac{2m\pi}{it}}e^{\frac{im\left( y-y_0 \right) ^2}{2t}}\sqrt{\frac{2m\pi}{it}}e^{\frac{im\left( z-z_0 \right) ^2}{2t}}=\prod_{i=1}^3{\sqrt{\frac{2m\pi}{it}}e^{\frac{im\left( \mathbf{x}-\mathbf{x}_0 \right) _{i}^{2}}{2t}}}
+\\
+&=\left( \frac{2m\pi}{it} \right) ^{\frac{3}{2}}e^{\frac{im\left[ \left( x-x_0 \right) ^2+\left( y-y_0 \right) ^2+\left( z-z_0 \right) ^2 \right]}{2t}}
+\\
+&=\left( \frac{2m\pi}{it} \right) ^{\frac{3}{2}}e^{\frac{im\left( \mathbf{x}-\mathbf{x}_0 \right) ^2}{2t}}
+    \end{aligned}
+\end{equation}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+2.
+当考虑相对论效应
+\begin{equation}
+    E=\sqrt{\mathbf{p}^2+m^2}
+\end{equation}
+则时间演化算符为
+\begin{equation}
+    \begin{aligned}
+        U(t)&=\langle \mathbf{x}|e^{-it\sqrt{\hat{\mathbf{p}}^2+m^2}}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}\langle \mathbf{x}|e^{-it\sqrt{\hat{\mathbf{p}}^2+m^2}}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}\langle \mathbf{x}|e^{-it\sqrt{\mathbf{p}^2+m^2}}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}e^{-it\sqrt{\mathbf{p}^2+m^2}}\langle \mathbf{x}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}e^{-it\sqrt{\mathbf{p}^2+m^2}}\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{i\mathbf{p}\cdot \mathbf{x}}\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{-i\mathbf{p}\cdot \mathbf{x}_0}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int{\mathrm{d}^3p}e^{-it\sqrt{\mathbf{p}^2+m^2}}e^{i\mathbf{p}\cdot \left( \mathbf{x}-\mathbf{x}_0 \right)}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int_{-\infty}^{\infty}{\mathrm{d}p_x}\int_{-\infty}^{\infty}{\mathrm{d}p_y}\int_{-\infty}^{\infty}{\mathrm{d}p_z}e^{-it\sqrt{\mathbf{p}^2+m^2}}e^{i\mathbf{p}\cdot \left( \mathbf{x}-\mathbf{x}_0 \right)}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int_0^{\infty}{\mathrm{d}p}\int_0^{\pi}{\mathrm{d}\theta}\int_0^{2\pi}{\mathrm{d}\varphi}p^2\sin \theta e^{-it\sqrt{p^2+m^2}}e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|\cos \theta}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int_0^{\infty}{\mathrm{d}p}p^2e^{-it\sqrt{p^2+m^2}}\int_0^{\pi}{\mathrm{d}\theta}\sin \theta e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|\cos \theta}\int_0^{2\pi}{\mathrm{d}\varphi}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int_0^{\infty}{\mathrm{d}p}p^2e^{-it\sqrt{p^2+m^2}}\cdot \frac{i}{p\left| \mathbf{x}-\mathbf{x}_0 \right|}\left( e^{-ip\left| \mathbf{x}-\mathbf{x}_0 \right|}-e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|} \right) \cdot 2\pi 
+\\
+&=\frac{i}{\left( 2\pi \right) ^2\left| \mathbf{x}-\mathbf{x}_0 \right|}\int_0^{\infty}{\mathrm{d}p}pe^{-it\sqrt{p^2+m^2}}\left( e^{-ip\left| \mathbf{x}-\mathbf{x}_0 \right|}-e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|} \right) 
+\\
+&=\frac{1}{\left( 2\pi \right) ^2\left| \mathbf{x}-\mathbf{x}_0 \right|}\int_0^{\infty}{\mathrm{d}p}pe^{-it\sqrt{p^2+m^2}}\cdot 2\sin ( p\left| \mathbf{x}-\mathbf{x}_0 \right|) 
+\\
+&=\frac{1}{2\pi ^2\left| \mathbf{x}-\mathbf{x}_0 \right|}\int_0^{\infty}{\mathrm{d}p}p\sin ( p\left| \mathbf{x}-\mathbf{x}_0 \right| ) e^{-it\sqrt{p^2+m^2}}
+    \end{aligned}
+\end{equation}
+其中
+\begin{equation}
+    e^{-it\sqrt{\hat{\mathbf{p}}^2+m^2}}|\mathbf{p}\rangle =e^{-it\sqrt{\mathbf{p}^2+m^2}}|\mathbf{p}\rangle 
+\end{equation}
+直角坐标系转换到球坐标系
+\begin{equation}
+    \begin{aligned}
+        \int_{-\infty}^{\infty}{\mathrm{d}p_x}\int_{-\infty}^{\infty}{\mathrm{d}p_y}\int_{-\infty}^{\infty}{\mathrm{d}p_z}&\Rightarrow \int_0^{\infty}{\mathrm{d}p}\int_0^{\pi}{\mathrm{d}\theta}\int_0^{2\pi}{\mathrm{d}\varphi}p^2\sin \theta 
+\\
+e^{i\mathbf{p}\cdot \left( \mathbf{x}-\mathbf{x}_0 \right)}&\Rightarrow e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|\cos \theta}
+    \end{aligned}
+\end{equation}
+积分计算
+\begin{equation}
+    \begin{aligned}
+        \int_0^{\pi}{\mathrm{d}\theta}\sin \theta e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|\cos \theta}&=-\int_0^{\pi}{\mathrm{d}\left( \cos \theta \right)}e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|\cos \theta}
+\\
+&=-\frac{1}{ip\left| \mathbf{x}-\mathbf{x}_0 \right|}\int_0^{\pi}{\mathrm{d}\left( ip\left| \mathbf{x}-\mathbf{x}_0 \right|\cos \theta \right)}e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|\cos \theta}
+\\
+&=-\frac{1}{ip\left| \mathbf{x}-\mathbf{x}_0 \right|}\int_{ip\left| \mathbf{x}-\mathbf{x}_0 \right|}^{-ip\left| \mathbf{x}-\mathbf{x}_0 \right|}{\mathrm{d}u}e^u
+\\
+&=-\frac{1}{ip\left| \mathbf{x}-\mathbf{x}_0 \right|}e^u\mid _{ip\left| \mathbf{x}-\mathbf{x}_0 \right|}^{-ip\left| \mathbf{x}-\mathbf{x}_0 \right|}
+\\
+&=-\frac{1}{ip\left| \mathbf{x}-\mathbf{x}_0 \right|}\left( e^{-ip\left| \mathbf{x}-\mathbf{x}_0 \right|}-e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|} \right) 
+\\
+&=\frac{i}{p\left| \mathbf{x}-\mathbf{x}_0 \right|}\left( e^{-ip\left| \mathbf{x}-\mathbf{x}_0 \right|}-e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|} \right) 
+    \end{aligned}
+\end{equation}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{经典场论基础}
+
+
+补充：根据最小作用量原理推导欧拉-拉格朗日方程
+\begin{equation}
+    \begin{aligned}
+        \delta S&=\int{d^4x}\delta \mathcal{L} 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}\delta \phi +\frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \left( \partial _{\mu}\phi \right) \right\} 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}\delta \phi +\frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\partial _{\mu}\left( \delta \phi \right) \right\} 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}\delta \phi +\frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\left( \partial _{\mu}\delta \phi \right) \right\} 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}\delta \phi +\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi \right) -\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)} \right) \delta \phi \right\} 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}\delta \phi -\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)} \right) \delta \phi +\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi \right) \right\} 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}-\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)} \right) \right\} \delta \phi +\int{d^4x}\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi \right) 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}-\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)} \right) \right\} \delta \phi +\oint_S{d\sigma _{\mu}}\frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi 
+\\
+&=\int{d^4x}\left\{ \frac{\partial \mathcal{L}}{\partial \phi}-\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)} \right) \right\} \delta \phi 
+    \end{aligned}
+\end{equation}
+
+
+
+对于作用量做变分
+
+时空倒数和变分可以交换顺序
+\begin{equation}
+    \delta \left( \partial _{\mu}\phi \right) =\partial _{\mu}\left( \delta \phi \right) 
+\end{equation}
+整理
+
+求导性质，
+\begin{equation}
+    \begin{aligned}
+        \partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi \right) &=\frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\left( \partial _{\mu}\delta \phi \right) +\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)} \right) \delta \phi 
+\\
+\frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\left( \partial _{\mu}\delta \phi \right) &=\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi \right) -\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)} \right) \delta \phi 
+    \end{aligned}
+\end{equation}
+
+四维形式的高斯积分
+\begin{equation}
+    \int_V{d^4x}\partial _{\mu}\left( \frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi \right) =\oint_S{d\sigma _{\mu}}\frac{\partial \mathcal{L}}{\partial \left( \partial _{\mu}\phi \right)}\delta \phi 
+\end{equation}
+对全空间积分变成对全
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{K-G场作为谐振子}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{K-G场在时空背景下}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{习题}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{习题2.1}
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{习题2.2}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{习题2.3}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{习题2.4}
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{习题2.5}
+
+
+
+
+
+
+
+
+
+
+
+
+
