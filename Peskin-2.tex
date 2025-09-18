@@ -2,11 +2,9 @@
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{场观点的必要性}
+\section{2.1}
 
-
-因果性
-
+\subsection{推导：公式写法1}
 
 1.
 当考虑非相对论效应
@@ -54,7 +52,119 @@
     \end{aligned}
 \end{equation}
 
+\subsection{推导：公式：写法二}
+对于时间演化算符
+\begin{equation}
+    U(t)=\langle \mathbf{x}|e^{-i\hat{H}t}|\mathbf{x}_0\rangle 
+\end{equation}
+1.当非相对论性哈密顿量
+\begin{equation}
+    E=\frac{\mathbf{p}^2}{2m}\,\Rightarrow \hat{H}=\frac{\hat{\mathbf{p}}^2}{2m}
+\end{equation}
+得到
+\begin{equation}
+    \begin{aligned}
+        U(t)&=\langle \mathbf{x}|e^{-i\frac{\hat{\mathbf{p}}^2}{2m}t}|\mathbf{x}_0\rangle 
+\\
+&=\langle \mathbf{x}|e^{-\frac{it}{2m}\hat{\mathbf{p}}^2}|\mathbf{x}_0\rangle 
+    \end{aligned}
+\end{equation}
+2.插入归一化关系
+\begin{equation}
+    \int{\mathrm{d}^3p}|\mathbf{p}\rangle \langle \mathbf{p}|=1
+\end{equation}
+得到
+\begin{equation}
+    U(t)=\int{\mathrm{d}^3p}\langle \mathbf{x}|e^{-\frac{it}{2m}\hat{\mathbf{p}}^2}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\end{equation}
+3.根据
+\begin{equation}
+    \hat{\mathbf{p}}^2|\mathbf{p}\rangle =\mathbf{p}^2|\mathbf{p}\rangle 
+\end{equation}
+写出
+\begin{equation}
+    e^{-\frac{it}{2m}\hat{\mathbf{p}}^2}|\mathbf{p}\rangle =e^{-\frac{it}{2m}\mathbf{p}^2}|\mathbf{p}\rangle 
+\end{equation}
+得到
+\begin{equation}
+    \begin{aligned}
+        U(t)&=\int{\mathrm{d}^3p}\langle \mathbf{x}|e^{-\frac{it}{2m}\mathbf{p}^2}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+\\
+&=\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2}\langle \mathbf{x}|\mathbf{p}\rangle \langle \mathbf{p}|\mathbf{x}_0\rangle 
+    \end{aligned}
+\end{equation}
+4.
+因为
+
+写出
+\begin{equation}
+    \begin{aligned}
+        \langle \mathbf{x}|\mathbf{p}\rangle &=\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{i\mathbf{p}\cdot \mathbf{x}}
+\\
+\langle \mathbf{p}|\mathbf{x}_0\rangle &=\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{-i\mathbf{p}\cdot \mathbf{x}_0}
+    \end{aligned}
+\end{equation}
+得到
+\begin{equation}
+    \begin{aligned}
+        U(t)&=\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2}\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{i\mathbf{p}\cdot \mathbf{x}}\left( \frac{1}{2\pi} \right) ^{\frac{3}{2}}e^{-i\mathbf{p}\cdot \mathbf{x}_0}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2}e^{i\mathbf{p}\cdot \left( \mathbf{x}-\mathbf{x}_0 \right)}
+\\
+&=\frac{1}{\left( 2\pi \right) ^3}\int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2+i\left( \mathbf{x}-\mathbf{x}_0 \right) \cdot \mathbf{p}}
+    \end{aligned}
+\end{equation}
+6.根据高斯积分
+\begin{equation}
+    \int_{-\infty}^{+\infty}{e^{-ax^2+bx}\mathrm{d}x}=\sqrt{\frac{\pi}{a}}e^{\frac{b^2}{4a}}
+\end{equation}
+计算积分
+\begin{equation}
+    \begin{aligned}
+        \int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2+i\left( \mathbf{x}-\mathbf{x}_0 \right) \cdot \mathbf{p}}&=\int_{-\infty}^{+\infty}{\mathrm{d}p_x\mathrm{d}p_y\mathrm{d}p_z}e^{-\frac{it}{2m}\left( p_{x}^{2}+p_{y}^{2}+p_{z}^{2} \right) +i\left[ \left( x-x_0 \right) p_x+\left( y-y_0 \right) p_y+\left( z-z_0 \right) p_z \right]}
+\\
+&=\int_{-\infty}^{+\infty}{\mathrm{d}p_x}e^{-\frac{it}{2m}p_{x}^{2}+i\left( x-x_0 \right) p_x}\int_{-\infty}^{+\infty}{\mathrm{d}p_y}e^{-\frac{it}{2m}p_{y}^{2}+i\left( y-y_0 \right) p_y}\int_{-\infty}^{+\infty}{\mathrm{d}p_z}e^{-\frac{it}{2m}p_{z}^{2}+i\left( z-z_0 \right) p_z}
+\\
+&=\sqrt{\frac{2m\pi}{it}}e^{\frac{im}{2t}\left( x-x_0 \right) ^2}\sqrt{\frac{2m\pi}{it}}e^{\frac{im}{2t}\left( y-y_0 \right) ^2}\sqrt{\frac{2m\pi}{it}}e^{\frac{im}{2t}\left( z-z_0 \right) ^2}
+\\
+&=\left( \frac{2m\pi}{it} \right) ^{\frac{3}{2}}e^{\frac{im}{2t}\left[ \left( x-x_0 \right) ^2+\left( y-y_0 \right) ^2+\left( z-z_0 \right) ^2 \right]}
+\\
+&=\left( \frac{2m\pi}{it} \right) ^{\frac{3}{2}}e^{\frac{im}{2t}\left( \mathbf{x}-\mathbf{x}_0 \right) ^2}
+    \end{aligned}
+\end{equation}
+得到
+\begin{equation}
+    \begin{aligned}
+        U(t)&=\frac{1}{\left( 2\pi \right) ^3}\left( \frac{2m\pi}{it} \right) ^{\frac{3}{2}}e^{\frac{im}{2t}\left( \mathbf{x}-\mathbf{x}_0 \right) ^2}
+\\
+&=\left( \frac{m}{2\pi it} \right) ^{\frac{3}{2}}e^{\frac{im}{2t}\left( \mathbf{x}-\mathbf{x}_0 \right) ^2}
+    \end{aligned}
+\end{equation}
+
+
+积分的计算还可以写成
+由
+\begin{equation}
+    \int_{-\infty}^{+\infty}{e^{-ax^2+bx}\mathrm{d}x}=\sqrt{\frac{\pi}{a}}e^{\frac{b^2}{4a}}
+\end{equation}
+写出
+\begin{equation}
+    \int_{-\infty}^{+\infty}{\mathrm{d}p_j}e^{-\frac{it}{2m}p_{j}^{2}+i\left( \mathbf{x}-\mathbf{x}_0 \right) _jp_j}=\sqrt{\frac{2m\pi}{it}}e^{\frac{im\left( \mathbf{x}-\mathbf{x}_0 \right) _{j}^{2}}{2t}}
+\end{equation}
+得到
+\begin{equation}
+    \begin{aligned}
+        \int{\mathrm{d}^3p}e^{-\frac{it}{2m}\mathbf{p}^2+i\left( \mathbf{x}-\mathbf{x}_0 \right) \cdot \mathbf{p}}&=\prod_{j=1}^3{\int_{-\infty}^{+\infty}{\mathrm{d}p_j}e^{-\frac{it}{2m}p_{j}^{2}+i\left( \mathbf{x}-\mathbf{x}_0 \right) _jp_j}}
+\\
+&=\prod_{j=1}^3{\sqrt{\frac{2m\pi}{it}}e^{\frac{im\left( \mathbf{x}-\mathbf{x}_0 \right) _{j}^{2}}{2t}}}
+\\
+&=\left( \frac{2m\pi}{it} \right) ^{\frac{3}{2}}e^{\frac{im}{2t}\left( \mathbf{x}-\mathbf{x}_0 \right) ^2}
+    \end{aligned}
+\end{equation}
+
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{推导：公式:写法1}
 2.
 当考虑相对论效应
 \begin{equation}
@@ -118,6 +228,11 @@ e^{i\mathbf{p}\cdot \left( \mathbf{x}-\mathbf{x}_0 \right)}&\Rightarrow e^{ip\le
 &=\frac{i}{p\left| \mathbf{x}-\mathbf{x}_0 \right|}\left( e^{-ip\left| \mathbf{x}-\mathbf{x}_0 \right|}-e^{ip\left| \mathbf{x}-\mathbf{x}_0 \right|} \right) 
     \end{aligned}
 \end{equation}
+
+\subsection{推导：公式：写法2}
+
+
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{经典场论基础}
