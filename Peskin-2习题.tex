@@ -1,0 +1,122 @@
+\section{习题}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\subsection{习题2.1}
+
+2.1 Classical electromagnetism (with no sources) follows from the action
+
+$$S = \int d^4x \left(-\frac{1}{4} F_{\mu\nu}F^{\mu\nu}\right), \quad \text{where } F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu.$$
+
+(a) Derive Maxwell's equations as the Euler-Lagrange equations of this action, treating the components $A_\mu(x)$ as the dynamical variables. Write the equations in standard form by identifying $E^i = -F^{0i}$ and $\epsilon^{ijk}B^k = -F^{ij}$.
+
+(b) Construct the energy-momentum tensor for this theory. Note that the usual procedure does not result in a symmetric tensor. To remedy that, we can add to $T^{\mu\nu}$ a term of the form $\partial_\lambda K^{\lambda\mu\nu}$, where $K^{\lambda\mu\nu}$ is antisymmetric in its first two indices. Such an object is automatically divergenceless, so
+
+$$\hat{T}^{\mu\nu} = T^{\mu\nu} + \partial_\lambda K^{\lambda\mu\nu}$$
+
+is an equally good energy-momentum tensor with the same globally conserved energy and momentum. Show that this construction, with
+
+$$K^{\lambda\mu\nu} = F^{\mu\lambda}A^\nu,$$
+
+leads to an energy-momentum tensor $\hat{T}$ that is symmetric and yields the standard formulae for the electromagnetic energy and momentum densities:
+
+$$\mathcal{E} = \frac{1}{2} (E^2 + B^2); \quad \mathbf{S} = \mathbf{E} \times \mathbf{B}$$.
+
+
+\subsubsection{解答：运动方程，方法1}
+
+
+\subsubsection{解答：运动方程，方法2}
+
+
+\subsubsection{解答：真空麦克斯韦方程，方法1}
+推导1：
+\begin{equation}
+    \partial _{\mu}F^{\mu 0}=0\Rightarrow \nabla \cdot \mathbf{E}=0
+\end{equation}
+
+
+推导2：
+\begin{equation}
+    \partial _{\mu}F^{\mu i}=0\Rightarrow \nabla \times \mathbf{B}=\frac{\partial \mathbf{E}}{\partial t}
+\end{equation}
+
+推导3：
+\begin{equation}
+    \partial ^iF^{jk}+\partial ^jF^{ki}+\partial ^kF^{ij}=0\Rightarrow \nabla \cdot \mathbf{B}=0
+\end{equation}
+
+
+推导4：
+\begin{equation}
+    \partial ^0F^{ij}+\partial ^iF^{j0}+\partial ^jF^{0i}=0\Rightarrow \nabla \times \mathbf{E}=-\frac{\partial \mathbf{B}}{\partial t}
+\end{equation}
+
+
+
+\subsubsection{解答：麦克斯韦方程，方法2}
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\subsection{习题2.2}
+
+2.2 The complex scalar field. Consider the field theory of a complex-valued scalar field obeying the Klein-Gordon equation. The action of this theory is
+
+$$S = \int d^4x (\partial_\mu \phi^* \partial^\mu \phi - m^2 \phi^* \phi).$$
+
+It is easiest to analyze this theory by considering $\phi(x)$ and $\phi^{*}(x)$, rather than the real and imaginary parts of $\phi(x)$, as the basic dynamical variables.
+
+(a) Find the conjugate momenta to $\phi(x)$ and $\phi^{*}(x)$ and the canonical commutation relations. Show that the Hamiltonian is
+
+$$H=\int d^{3}x\,(\pi^{*}\pi+\nabla\phi^{*}\cdot\nabla\phi+m^{2}\phi^{*}\phi).$$
+
+Compute the Heisenberg equation of motion for $\phi(x)$ and show that it is indeed the Klein-Gordon equation.
+
+(b) Diagonalize $H$ by introducing creation and annihilation operators. Show that the theory contains two sets of particles of mass $m$.
+
+(c) Rewrite the conserved charge
+
+$$Q=\int d^{3}x\,\frac{i}{2}(\phi^{*}\pi^{*}-\pi\phi)$$
+
+in terms of creation and annihilation operators, and evaluate the charge of the particles of each type.
+
+(d) Consider the case of two complex Klein-Gordon fields with the same mass. Label the fields as $\phi_{a}(x)$, where $a=1,2$. Show that there are now four conserved charges, one given by the generalization of part (c), and the other three given by
+
+$$Q^{i}=\int d^{3}x\,\frac{i}{2}(\phi^{*}_{a}(\sigma^{i})_{ab}\pi^{*}_{b}-\pi_{a} (\sigma^{i})_{ab}\phi_{b}),$$
+
+where $\sigma^{i}$ are the Pauli sigma matrices. Show that these three charges have the commutation relations of angular momentum ($SU(2)$). Generalize these results to the case of $n$ identical complex scalar fields.4
+
+Footnote 4: With some additional work you can show that there are actually six conserved charges in the case of two complex fields, and $n(2n-1)$ in the case of $n$ fields, corresponding to the generators of the rotation group in four and $2n$ dimensions, respectively. The extra symmetries often do not survive when nonlinear interactions of the fields are included.
+
+
+
+
+
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\subsection{习题2.3}
+Evaluate the function
+$$\langle 0|\,\phi(x)\phi(y)\,|0\rangle=D(x-y)=\int\frac{d^{3}p}{(2\pi)^{3}}\frac{1 }{2E_{\mathbf{p}}}e^{-ip\cdot(x-y)}$$，
+for $(x-y)$ spacelike so that $(x-y)^{2}=-r^{2}$, explicitly in terms of Bessel functions.
+
+
+
+
+
+
+
+
+
+
+

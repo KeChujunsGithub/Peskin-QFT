@@ -1,0 +1,82 @@
+\section{习题4}
+
+\newpage
+\subsection{4.1}
+Let us return to the problem of the creation of Klein-Gordon particles by a classical source. Recall from Chapter 2 that this process can be described by the Hamiltonian
+$$H = H_0 + \int d^3x (-j(t, x)\phi(x)),$$
+where $H_0$ is the free Klein-Gordon Hamiltonian, $\phi(x)$ is the Klein-Gordon field, and $j(x)$ is a c-number scalar function. We found that, if the system is in the vacuum state before the source is turned on, the source will create a mean number of particles
+$$\langle N \rangle = \int \frac{d^3p}{(2\pi)^3} \frac{1}{2E_p} |\bar{g}(p)|^2.$$
+In this problem we will verify that statement, and extract more detailed information, by using a perturbation expansion in the strength of the source.
+(a) Show that the probability that the source creates no particles is given by
+$$P(0) = \left| \langle 0 | T \left\{ \exp[i \int d^4x j(x)\phi_I(x)] \right\} |0\rangle \right|^2.$$
+(b) Evaluate the term in $P(0)$ of order $j^2$, and show that $P(0) = 1 - \lambda + \mathcal{O}(j^4)$, where $\lambda$ equals the expression given above for $\langle N \rangle$.
+(c) Represent the term computed in part (b) as a Feynman diagram. Now represent the whole pertubation series for $P(0)$ in terms of Feynman diagrams. Show that this series exponentiates, so that it can be summed exactly: $P(0) = \exp(-\lambda)$.
+(d) Compute the probability that the source creates one particle of momentum $k$. Perform this computation first to $\mathcal{O}(j)$ and then to all orders, using the trick of part (c) to sum the series.
+(e) Show that the probability of producing $n$ particles is given by
+$$P(n) = (1/n!) \lambda^n \exp(-\lambda).$$
+This is a Poisson distribution.
+(f) Prove the following facts about the Poisson distribution:
+$$\sum_{n=0}^{\infty} P(n) = 1; \quad \langle N \rangle = \sum_{n=0}^{\infty} nP(n) = \lambda.$$
+The first identity says that the $P(n)$'s are properly normalized probabilities, while the second confirms our proposal for $\langle N \rangle$. Compute the mean square fluctuation $\langle (N - \langle N \rangle)^2 \rangle$.
+
+\newpage
+\subsection{4.2}
+Decay of a scalar particle. Consider the following Lagrangian, involving two real scalar fields $\Phi$ and $\phi$:
+$$\mathcal{L} = \frac{1}{2} (\partial_{\mu} \Phi)^2 - \frac{1}{2} M^2 \Phi^2 + \frac{1}{2} (\partial_{\mu} \phi)^2 - \frac{1}{2} m^2 \phi^2 - \mu \Phi \phi \phi.$$
+The last term is an interaction that allows a $\Phi$ particle to decay into two $\phi$'s, provided that $M > 2m$. Assuming that this condition is met, calculate the lifetime of the $\Phi$ to lowest order in $\mu$.
+
+\newpage
+\subsection{4.3}
+Linear sigma model. The interactions of pions at low energy can be described by a phenomenological model called the linear sigma model. Essentially, this model consists of $N$ real scalar fields coupled by a $\phi^4$ interaction that is symmetric under rotations of the $N$ fields. More specifically, let $\Phi^i(x), i = 1, \ldots, N$ be a set of $N$ fields, governed by the Hamiltonian
+$$H = \int d^3 x \left( \frac{1}{2} (\Pi^i)^2 + \frac{1}{2} (\nabla \Phi^i)^2 + V(\Phi^2) \right),$$
+where $(\Phi^i)^2 = \Phi \cdot \Phi$, and
+$$V(\Phi^2) = \frac{1}{2} m^2 (\Phi^i)^2 + \frac{\lambda}{4} ((\Phi^i)^2)^2$$
+is a function symmetric under rotations of $\Phi$. For (classical) field configurations of $\Phi^i(x)$ that are constant in space and time, this term gives the only contribution to $H$; hence, $V$ is the field potential energy.
+
+(What does this Hamiltonian have to do with the strong interactions? There are two types of light quarks, $u$ and $d$. These quarks have identical strong interactions, but different masses. If these quarks are massless, the Hamiltonian of the strong interactions is invariant to unitary transformations of the 2-component object $(u,d)$:
+$$\begin{pmatrix} u \\ d \end{pmatrix} \rightarrow \exp(i \alpha \cdot \sigma / 2) \begin{pmatrix} u \\ d \end{pmatrix}.$$
+This transformation is called an isospin rotation. If, in addition, the strong interactions are described by a vector "gluon" field (as is true in QCD), the strong interaction Hamiltonian is invariant to the isospin rotations done separately on the left-handed and right-handed components of the quark fields. Thus, the complete symmetry of QCD with two massless quarks is $SU(2) \times SU(2)$. It happens that $SO(4)$, the group of rotations in 4 dimensions, is isomorphic to $SU(2) \times SU(2)$, so for $N = 4$, the linear sigma model has the same symmetry group as the strong interactions.)
+(a) Analyze the linear sigma model for $m^2 > 0$ by noticing that, for $\lambda = 0$, the Hamiltonian given above is exactly $N$ copies of the Klein-Gordon Hamiltonian. We can then calculate scattering amplitudes as perturbation series in the parameter $\lambda$. Show that the propagator is
+$$\Phi^i(x) \Phi^j(y) = \delta^{ij} D_F (x - y),$$
+where $D_F$ is the standard Klein-Gordon propagator for mass $m$, and that there is one type of vertex given by
+$$k \quad l \\
+\quad i \quad j$$
+$$= -2i \lambda (\delta^{ij} \delta^{kl} + \delta^{il} \delta^{jk} + \delta^{ik} \delta^{jl}).$$
+(That is, the vertex between two $\Phi^1$s and two $\Phi^2$s has the value $(-2i \lambda)$; that between four $\Phi^1$s has the value $(-6i \lambda)$.) Compute, to leading order in $\lambda$, the differential cross sections $d\sigma /d\Omega$, in the center-of-mass frame, for the scattering processes
+$$\Phi^1 \Phi^2 \rightarrow \Phi^1 \Phi^2, \quad \Phi^1 \Phi^1 \rightarrow \Phi^2 \Phi^2, \quad \text{and} \quad \Phi^1 \Phi^1 \rightarrow \Phi^1 \Phi^1$$
+as functions of the center-of-mass energy.
+(b) Now consider the case $m^2 < 0: m^2 = -\mu^2$. In this case, $V$ has a local maximum, rather than a minimum, at $\Phi^i = 0$. Since $V$ is a potential energy, this implies that the ground state of the theory is not near $\Phi^i = 0$ but rather is obtained by shifting $\Phi^i$ toward the minimum of $V$. By rotational invariance, we can consider this shift to be in the $N$th direction. Write, then,
+$$\Phi^i(x) = \pi^i(x), \quad i = 1, \ldots, N-1,$$
+$$\Phi^N(x) = v + \sigma(x),$$
+where $v$ is a constant chosen to minimize $V$. (The notation $\pi^i$ suggests a pion field and should not be confused with a canonical momentum.) Show that, in these new coordinates (and substituting for $v$ its expression in terms of $\lambda$ and $\mu$), we have a theory of a massive $\sigma$ field and $N-1$ massless pion fields, interacting through cubic and quartic potential energy terms which all become small as $\lambda \to 0$. Construct the Feynman rules by assigning values to the propagators and vertices:
+$$\sigma \overset{\frown}{\sigma} = \quad \begin{array}{c}
+\quad i \quad j \\
+\quad k \quad l \\
+\quad i \quad j \quad i \quad j
+\end{array}$$
+(c) Compute the scattering amplitude for the process
+$$\pi^i(p_1) \pi^j(p_2) \rightarrow \pi^k(p_3) \pi^l(p_4)$$
+to leading order in $\lambda$. There are now four Feynman diagrams that contribute:
+Show that, at threshold ($p_i = 0$), these diagrams sum to zero. (Hint: It may be easiest to first consider the specific process $\pi^1 \pi^1 \rightarrow \pi^2 \pi^2$, for which only the first and fourth diagrams are nonzero, before tackling the general case.) Show that, in the special case $N = 2$ (1 species of pion), the term of $\mathcal{O}(p^2)$ also cancels.
+(d) Add to $V$ a symmetry-breaking term,
+$$\Delta V = - a \Phi^N,$$
+where $a$ is a (small) constant. (In QCD, a term of this form is produced if the $u$ and $d$ quarks have the same nonvanishing mass.) Find the new value of $v$ that minimizes $V$, and work out the content of the theory about that point. Show that the pion acquires a mass such that $m_{\pi}^2 \sim a$, and show that the pion scattering amplitude at threshold is now nonvanishing and also proportional to $a$.
+
+\newpage
+\subsection{4.4}
+Rutherford scattering. The cross section for scattering of an electron by the Coulomb field of a nucleus can be computed, to lowest order, without quantizing the electromagnetic field. Instead, treat the field as a given, classical potential $A^\mu(x)$. The interaction Hamiltonian is
+$$H_I = \int d^3x e \bar{\psi} \gamma_\mu \psi A^\mu,$$
+where $\psi(x)$ is the usual quantized Dirac field.
+(a) Show that the T-matrix element for electron scattering off a localized classical potential is, to lowest order,
+$$\langle p'|iT|p\rangle = -ie\bar{u}(p')\gamma_\mu u(p) \cdot \tilde{A}^\mu(p'-p),$$
+where $\tilde{A}^\mu(q)$ is the four-dimensional Fourier transform of $A^\mu(x)$.
+(b) If $A^\mu(x)$ is time independent, its Fourier transform contains a delta function of energy. It is then natural to define
+$$\langle p'|iT|p\rangle = i\mathcal{M} \cdot (2\pi)\delta(E_f - E_i),$$
+where $E_i$ and $E_f$ are the initial and final energies of the particle, and to adopt a new Feynman rule for computing $\mathcal{M}$:
+$$\mathcal{M} = -ie\bar{u}(p')\gamma_\mu u(p) \cdot \tilde{A}^\mu(\mathbf{p}'-\mathbf{p}),$$
+where $\tilde{A}^\mu(\mathbf{q})$ is the three-dimensional Fourier transform of $A^\mu(\mathbf{x})$. Given this definition of $\mathcal{M}$, show that the cross section for scattering off a time-independent, localized potential is
+$$d\sigma = \frac{1}{v_i} \frac{1}{2E_i} \frac{d^3 p_f}{(2\pi)^3} \frac{1}{2E_f} |\mathcal{M}(p_i \rightarrow p_f)|^2 (2\pi) \delta(E_f - E_i),$$
+where $v_i$ is the particle's initial velocity. This formula is a natural modification of (4.79). Integrate over $|p_f|$ to find a simple expression for $d\sigma/d\Omega$.
+(c) Specialize to the case of electron scattering from a Coulomb potential ($A^0 = Ze/4\pi r$). Working in the nonrelativistic limit, derive the Rutherford formula,
+$$\frac{d\sigma}{d\Omega} = \frac{\alpha^2 Z^2}{4m^2 v^4 \sin^4 (\theta/2)}.$$
+(With a few calculational tricks from Section 5.1, you will have no difficulty evaluating the general cross section in the relativistic case; see Problem 5.1.)

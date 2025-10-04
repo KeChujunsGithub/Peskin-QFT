@@ -1,0 +1,129 @@
+\section{习题5}
+
+\newpage
+\subsection{5.1}
+
+Coulomb scattering.
+
+Repeat the computation of Problem 4.4, part (c), this time using the full relativistic expression for the matrix element. You should find, for the spin-averaged cross section,
+
+$$\frac{d\sigma}{d\Omega}=\frac{\alpha^{2}}{4|\mathbf{p}|^{2}\beta^{2}\sin^{4}(\theta/2)}\Big{(}1-\beta^{2}\sin^{2}\frac{\theta}{2}\Big{)},$$
+
+where $\mathbf{p}$ is the electron's 3-momentum and $\beta$ is its velocity. This is the \textit{Mott formula} for Coulomb scattering of relativistic electrons. Now derive it in a second way, by working out the cross section for electron-muon scattering, in the muon rest frame, retaining the electron mass but sending $m_{\mu} \rightarrow \infty$.
+
+\newpage
+\subsection{5.2}
+
+Bhabha scattering. Compute the differential cross section $d\sigma/d\cos\theta$ for Bhabha scattering, $e^{+}e^{-} \rightarrow e^{+}e^{-}$. You may work in the limit $E_{cm} \gg m_e$, in which it is permissible to ignore the electron mass. There are two Feynman diagrams; these must be added in the invariant matrix element before squaring. Be sure that you have the correct relative sign between these diagrams. The intermediate steps are complicated, but the final result is quite simple. In particular, you may find it useful to introduce the Mandelstam variables $s, t, $ and $u$. Note that, if we ignore the electron mass, $s + t + u = 0$. You should be able to cast the differential cross section into the form
+$$\frac{d\sigma}{d\cos\theta} = \frac{\pi\alpha^2}{s} \left[ u^2 \left( \frac{1}{s} + \frac{1}{t} \right)^2 + \left( \frac{t}{s} \right)^2 + \left( \frac{s}{t} \right)^2 \right].$$
+Rewrite this formula in terms of $\cos\theta$ and graph it. What feature of the diagrams causes the differential cross section to diverge as $\theta \rightarrow 0$?
+
+\newpage
+\subsection{5.3}
+
+The spinor product formalism introduced in Problem 3.3 provides an efficient way to compute tree diagrams involving massless particles. Recall that in Problem 3.3 we defined spinor products as follows: Let $u_{L0}, u_{R0}$ be the left- and right-handed spinors at some fixed lightlike momentum $k_0$. These satisfy
+$$u_{L0}\bar{u}_{L0} = \left( \frac{1-\gamma^5}{2} \right) \not{k}_0, \quad u_{R0}\bar{u}_{R0} = \left( \frac{1+\gamma^5}{2} \right) \not{k}_0.$$
+(These relations are just the projections onto definite helicity of the more standard formula $\sum u_0 \bar{u}_0 = \not{k}_0$.) Then define spinors for any other lightlike momentum $p$ by
+$$u_L(p) = \frac{1}{\sqrt{2p \cdot k_0}} \not{p} u_{R0}, \quad u_R(p) = \frac{1}{\sqrt{2p \cdot k_0}} \not{p} u_{L0}. \tag{2}$$
+We showed that these spinors satisfy $\not{p} u(p) = 0$; because there is no $m$ around, they can be used as spinors for either fermions or antifermions. We defined
+$$s(p_1, p_2) = \bar{u}_R(p_1) u_L(p_2), \quad t(p_1, p_2) = \bar{u}_L(p_1) u_R(p_2),$$
+and, in a special frame, we proved the properties
+$$t(p_1, p_2) = (s(p_2, p_1))^*, \quad s(p_1, p_2) = -s(p_2, p_1), \quad |s(p_1, p_2)|^2 = 2p_1 \cdot p_2. \tag{3}$$
+Now let us apply these results.
+
+(a) To warm up, give another proof of the last relation in Eq. (3) by using (1) to rewrite $|s(p_1, p_2)|^2$ as a trace of Dirac matrices, and then applying the trace calculus.
+
+(b) Show that, for any string of Dirac matrices,
+$$\text{tr} [\gamma^{\mu} \gamma^{\nu} \gamma^{\rho} \cdots] = \text{tr} [\cdots \gamma^{\rho} \gamma^{\nu} \gamma^{\mu}]$$
+where $\mu, \nu, \rho, \ldots = 0, 1, 2, 3, \text{ or } 5$. Use this identity to show that
+$$\bar{u}_L(p_1) \gamma^{\mu} u_L(p_2) = \bar{u}_R(p_2) \gamma^{\mu} u_R(p_1).$$
+
+(c) Prove the Fierz identity
+$$\bar{u}_L(p_1) \gamma^{\mu} u_L(p_2) \left[ \gamma_{\mu} \right]_{ab} = 2 \left[ u_L(p_2) \bar{u}_L(p_1) + u_R(p_1) \bar{u}_R(p_2) \right]_{ab},$$
+where $a, b = 1, 2, 3, 4$ are Dirac indices. This can be done by justifying the following statements: The right-hand side of this equation is a Dirac matrix; thus, it can be written as a linear combination of the 16 $\Gamma$ matrices discussed in Section 3.4. It satisfies
+$$\gamma^5[M] = -[M]\gamma^5,$$
+thus, it must have the form
+$$[M] = \left( \frac{1-\gamma^5}{2} \right) \gamma_\mu V^\mu + \left( \frac{1+\gamma^5}{2} \right) \gamma_\mu W^\mu$$
+where $V^\mu$ and $W^\mu$ are 4-vectors. These 4-vectors can be computed by trace technology; for example,
+$$V^\nu = \frac{1}{2} \text{tr} [\gamma^\nu \left( \frac{1-\gamma^5}{2} \right) M].$$
+
+(d) Consider the process $e^+ e^- \rightarrow \mu^+ \mu^-$, to the leading order in $\alpha$, ignoring the masses of both the electron and the muon. Consider first the case in which the electron and the final muon are both right-handed and the positron and the final antimuon are both left-handed. (Use the spinor $v_R$ for the antimuon and $\bar{u}_R$ for the positron.) Apply the Fierz identity to show that the amplitude can be evaluated directly in terms of spinor products. Square the amplitude and reproduce the result for
+$$\frac{d\sigma}{d \cos \theta} (e^{-R} e^{+L} \rightarrow \mu^{-R} \mu^{+L})$$
+given in Eq. (5.22). Compute the other helicity cross sections for this process and show that they also reproduce the results found in Section 5.2.
+
+(e) Compute the differential cross section for Bhabha scattering of massless electrons, helicity state by helicity state, using the spinor product formalism. The average over initial helicities, summed over final helicities, should reproduce the result of Problem 5.2. In the process, you should see how this result arises as the sum of definite-helicity contributions.
+
+\newpage
+\subsection{5.4}
+
+Positronium lifetimes.
+(a) Compute the amplitude $\mathcal{M}$ for $e^+ e^-$ annihilation into 2 photons in the extreme nonrelativistic limit (i.e., keep only the term proportional to zero powers of the electron and positron 3-momentum). Use this result, together with our formalism for fermion-antifermion bound states, to compute the rate of annihilation of the 1S states of positronium into 2 photons. You should find that the spin-1 states of positronium do not annihilate into 2 photons, confirming the symmetry argument of Problem 3.8. For the spin-0 state of positronium, you should find a result proportional to the square of the 1S wavefunction at the origin. Inserting the value of this wavefunction from nonrelativistic quantum mechanics, you should find
+$$\frac{1}{\tau} = \Gamma = \frac{\alpha^5 m_e}{2} \approx 8.03 \times 10^9 \sec^{-1}.$$
+A recent measurement$^+$ gives $\Gamma = 7.994 \pm .011 \, \text{nsec}^{-1}$; the 0.5\% discrepancy is accounted for by radiative corrections.
+
+(b) Computing the decay rates of higher-$l$ positronium states is somewhat more difficult; in the rest of this problem, we will consider the case $l = 1$. First, work out the terms in the $e^{+}e^{-} \rightarrow 2\gamma$ amplitude proportional to one power of the 3-momentum. (For simplicity, work in the center-of-mass frame.) Since
+$$\int \frac{d^3p}{(2\pi)^3} p^i \psi(p) = i \frac{\partial}{\partial x^i} \psi(x) \bigg|_{x=0}$$
+this piece of the amplitude has overlap with $P$-wave bound states. Show that the $S = 1$, but not the $S = 0$ states, can decay to 2 photons. Again, this is a consequence of $C$.
+
+(c) To compute the decay rates of these $P$-wave states, we need properly normalized state vectors. Denote the three $P$-state wavefunctions by
+$$\psi_i = x^i f(|x|), \quad \text{normalized to} \quad \int d^3x \psi_i^*(x) \psi_j(x) = \delta_{ij},$$
+and their Fourier transforms by $\psi_i(p)$. Show that
+$$|B(k)\rangle = \sqrt{2M} \int \frac{d^3p}{(2\pi)^3} \psi_i(p) a_{p + k/2}^\dagger \Sigma^i b_{-p + k/2}^\dagger |0\rangle$$
+is a properly normalized bound-state vector if $\Sigma^i$ denotes a set of three $2 \times 2$ matrices normalized to
+$$\sum_i \text{tr}(\Sigma^{i\dagger} \Sigma^i) = 1.$$
+To build $S = 1$ states, we should take each $\Sigma^i$ to contain a Pauli sigma matrix. In general, spin-orbit coupling will split the multiplet of $S = 1$, $L = 1$ states according to the total angular momentum $J$. The states of definite $J$ are given by
+$$J = 0: \quad \Sigma^i = \frac{1}{\sqrt{6}} \sigma^i,$$
+$$J = 1: \quad \Sigma^i = \frac{1}{2} \epsilon^{ijk} n^j \sigma^k,$$
+$$J = 2: \quad \Sigma^i = \frac{1}{\sqrt{3}} h^{ij} \sigma^j,$$
+where $n$ is a polarization vector satisfying $|n|^2 = 1$ and $h^{ij}$ is a traceless tensor, for which a typical value might be $h^{12} = 1$ and all other components zero.
+
+(d) Using the expanded form for the $e^{+}e^{-} \rightarrow 2\gamma$ amplitude derived in part (b) and the explicit form of the $S = 1$, $L = 1$, definite-$J$ positronium states found in part (c), compute, for each $J$, the decay rate of the state into two photons.
+
+$^+$D. W. Gidley et. al., Phys. Rev. Lett. 49, 525 (1982).
+
+\newpage
+\subsection{5.5}
+
+Physics of a massive vector boson. Add to QED a massive photon field $B_{\mu}$ of mass $M$, which couples to electrons via
+$$\Delta H = \int d^3 x \, (g\bar{\psi}\gamma^{\mu}\psi B_{\mu}).$$
+
+A massive photon in the initial or final state has three possible physical polarizations, corresponding to the three spacelike unit vectors in the boson's rest frame. These can be characterized invariantly, in terms of the boson's 4-momentum $k^{\mu}$, as the three vectors $\epsilon^{(i)}_{\mu}$ satisfying
+$$\epsilon^{(i)} \cdot \epsilon^{(j)} = -\delta^{ij}, \quad k \cdot \epsilon^{(i)} = 0.$$
+
+The four vectors $(k_{\mu}/M, \epsilon^{(i)}_{\mu})$ form a complete orthonormal basis. Because $B_{\mu}$ couples to the conserved current $\bar{\psi}\gamma^{\mu}\psi$, the Ward identity implies that $k_{\mu}$ dotted into the amplitude for $B$ production gives zero; thus we can replace:
+$$\sum_{i} \epsilon^{(i)}_{\mu} \epsilon^{(i)*}_{\nu} \rightarrow -g_{\mu\nu}.$$
+
+This gives a generalization to massive bosons of the Feynman trick for photon polarization vectors and simplifies the calculation of $B$ production cross sections. (Warning: This trick does not work (so simply) for “non-Abelian gauge fields”.) Let’s do a few of these computations, using always the approximation of ignoring the mass of the electron.
+
+(a) Compute the cross section for the process $e^{+}e^{-} \rightarrow B$. Compute the lifetime of the $B$, assuming that it decays only to electrons. Verify the relation
+$$\sigma(e^{+}e^{-} \rightarrow B) = \frac{12\pi^2}{M} \Gamma(B \rightarrow e^{+}e^{-})\delta(M^2 - s)$$
+discussed in Section 5.3.
+
+(b) Compute the differential cross section, in the center-of-mass system, for the process $e^{+}e^{-} \rightarrow \gamma + B$. (This calculation goes over almost unchanged to the realistic process $e^{+}e^{-} \rightarrow \gamma + Z^0$; this allows one to measure the number of decays of the $Z^0$ into unobserved final states, which is in turn proportional to the number of neutrino species.)
+
+(c) Notice that the cross section of part (b) diverges as $\theta \rightarrow 0$ or $\pi$. Let us analyze the region near $\theta = 0$. In this region, the dominant contribution comes from the t-channel diagram and corresponds intuitively to the emission of a photon from the electron line before $e^{+}e^{-}$ annihilation into a $B$. Let us rearrange the formula in such a way as to support this interpretation. First, note that the divergence as $\theta \rightarrow 0$ is cut off by the electron mass: Let the electron momentum be $p^{\mu} = (E, 0, 0, k)$, with $k = (E^2 - m_e^2)^{1/2}$, and let the photon momentum be $k^{\mu} = (xE, xE \sin \theta, 0, xE \cos \theta)$. Show that the denominator of the propagator then never becomes smaller than $\mathcal{O}(m_e^2/s)$. Now integrate the cross section of part (b) over forward angles, cutting off the $\theta$ integral at $\theta^2 \sim (m_e^2/s)$ and keeping only the leading logarithmic term, proportional to $\log(s/m_e^2)$. Show that, in this approximation, the cross section for forward photon emission can be written
+$$\sigma(e^{+}e^{-} \rightarrow \gamma + B) \approx \int dx f(x) \cdot \sigma(e^{+}e^{-} \rightarrow B \text{ at } E^2_{\text{cm}} = (1-x)s),$$
+where the annihilation cross section is evaluated for the collision of a positron of energy $E$ and an electron of energy $(1 - x)E$, and the function $f(x)$, the Weizsäcker-Williams distribution function, is given by
+$$f(x) = \frac{\alpha}{2\pi} \frac{1 + (1 - x)^2}{x} \cdot \log \left( \frac{s}{m_e^2} \right).$$
+This function arises universally in processes in which a photon is emitted collinearly from an electron line, independent of the subsequent dynamics. We will meet it again, in another context, in Problem 6.2.
+
+\newpage
+\subsection{5.6}
+
+This problem extends the spinor product technology of Problem 5.3 to external photons.
+(a) Let $k$ be the momentum of a photon, and let $p$ be another lightlike vector, chosen so that $p \cdot k \neq 0$. Let $u_R(p)$, $u_L(p)$ be spinors of definite helicity for fermions with the lightlike momentum $p$, defined according to the conventions of Problem 5.3. Define photon polarization vectors as follows:
+$$e_+^{\mu}(k) = \frac{1}{\sqrt{4p \cdot k}} \bar{u}_R(k) \gamma^{\mu} u_R(p), \quad e_-^{\mu}(k) = \frac{1}{\sqrt{4p \cdot k}} \bar{u}_L(k) \gamma^{\mu} u_L(p).$$
+Use the identity
+$$u_L(p) \bar{u}_L(p) + u_R(p) \bar{u}_R(p) = \not{p}$$
+to compute the polarization sum
+$$e_+^{\mu} e_+^{\nu*} + e_-^{\mu} e_-^{\nu*} = -g^{\mu\nu} + \frac{k^{\mu} p^{\nu} + k^{\nu} p^{\mu}}{p \cdot k}.$$
+The second term on the right gives zero when dotted with any photon emission amplitude $\mathcal{M}^{\mu}$, so we have
+$$|e_+ \cdot \mathcal{M}|^2 + |e_- \cdot \mathcal{M}|^2 = \mathcal{M}^{\mu} \mathcal{M}^{\nu*} (-g_{\mu\nu});$$
+thus, we can use the vectors $e_+, e_-$ to compute photon polarization sums.
+
+(b) Using the polarization vectors just defined, and the spinor products and the Fierz identity from Problem 5.3, compute the differential cross section for a massless electron and positron to annihilate into 2 photons. Show that the result agrees with the massless limit derived in (5.107):
+$$\frac{d\sigma}{d\cos\theta} = \frac{2\pi\alpha^2}{s} \left( \frac{1 + \cos^2 \theta}{\sin^2 \theta} \right)$$
+in the center-of-mass frame. It follows from the result of part (a) that this answer is independent of the particular vector $p$ used to define the polarization vectors; however, the calculation is greatly simplified by taking this vector to be the initial electron 4-vector.
+
+
+

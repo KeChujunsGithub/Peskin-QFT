@@ -1,0 +1,175 @@
+\section{习题3}
+
+\newpage
+\subsection{3.1}
+Lorentz group. Recall from Eq. (3.17) the Lorentz commutation relations,
+
+$$[J^{\mu\nu}, J^{\rho\sigma}] = i(g^{\nu\rho}J^{\mu\sigma} - g^{\mu\rho}J^{\nu\sigma} - g^{\nu\sigma}J^{\mu\rho} + g^{\mu\sigma}J^{\nu\rho}).$$
+
+(a) Define the generators of rotations and boosts as
+
+$$L^{i} = \frac{1}{2}\epsilon^{ijk}J^{jk}, \quad K^{i} = J^{0i},$$
+
+where $i, j, k = 1, 2, 3$. An infinitesimal Lorentz transformation can then be written
+$$\Phi \rightarrow (1 - i\theta \cdot L - i\beta \cdot K)\Phi.$$
+Write the commutation relations of these vector operators explicitly. (For example, $[L^i, L^j] = ie^{ijk}L^k$.) Show that the combinations
+$$J_+ = \frac{1}{2}(L + iK) \quad \text{and} \quad J_- = \frac{1}{2}(L - iK)$$
+commute with one another and separately satisfy the commutation relations of angular momentum.
+
+(b) The finite-dimensional representations of the rotation group correspond precisely to the allowed values for angular momentum: integers or half-integers. The result of part (a) implies that all finite-dimensional representations of the Lorentz group correspond to pairs of integers or half integers, $(j_+, j_-)$, corresponding to pairs of representations of the rotation group. Using the fact that $J = \sigma/2$ in the spin-$1/2$ representation of angular momentum, write explicitly the transformation laws of the 2-component objects transforming according to the $(\frac{1}{2}, 0)$ and $(0, \frac{1}{2})$ representations of the Lorentz group. Show that these correspond precisely to the transformations of $\psi_L$ and $\psi_R$ given in (3.37).
+
+(c) The identity $\sigma T = -\sigma^2\sigma\sigma^2$ allows us to rewrite the $\psi_L$ transformation in the unitarily equivalent form
+$$\psi' \rightarrow \psi'(1 + i\theta \cdot \frac{\sigma}{2} + \beta \cdot \frac{\sigma}{2}),$$
+where $\psi' = \psi_L^T\sigma^2$. Using this law, we can represent the object that transforms as $(\frac{1}{2}, \frac{1}{2})$ as a $2 \times 2$ matrix that has the $\psi_R$ transformation law on the left and, simultaneously, the transposed $\psi_L$ transformation on the right. Parametrize this matrix as
+$$\left( \begin{array}{cc}
+V^0 + V^3 & V^1 - iV^2 \\
+V^1 + iV^2 & V^0 - V^3 
+\end{array} \right).$$
+Show that the object $V^\mu$ transforms as a 4-vector.
+
+\newpage
+\subsection{3.2}
+Derive the Gordon identity,
+$$\bar{u}(p') \gamma^\mu u(p) = \bar{u}(p') \left[ \frac{p'^\mu + p^\mu}{2m} + \frac{i\sigma^\mu q_\nu}{2m} \right] u(p),$$
+where $q = (p' - p)$. We will put this formula to use in Chapter 6.
+
+\newpage
+\subsection{3.3}
+Spinor products. (This problem, together with Problems 5.3 and 5.6, introduces an efficient computational method for processes involving massless particles.) Let $k_0^\mu$, $k_1^\mu$ be fixed 4-vectors satisfying $k_0^2 = 0$, $k_1^2 = -1$, $k_0 \cdot k_1 = 0$. Define basic spinors in the following way: Let $u_{LO}$ be the left-handed spinor for a fermion with momentum $k_0$. Let $u_{RO} = k_1 u_{LO}$. Then, for any $p$ such that $p$ is lightlike ($p^2 = 0$), define
+$$u_L(p) = \frac{1}{\sqrt{2p \cdot k_0}} p' u_{RO} \quad \text{and} \quad u_R(p) = \frac{1}{\sqrt{2p \cdot k_0}} p' u_{LO}.$$
+This set of conventions defines the phases of spinors unambiguously (except when $p$ is parallel to $k_0$).
+
+(a) Show that $k_0 u_{RO} = 0$. Show that, for any lightlike $p$, $p' u_L(p) = p' u_R(p) = 0$.
+
+(b) For the choices $k_0 = (E, 0, 0, -E), \, k_1 = (0, 1, 0, 0),$ construct $u_{L0}, \, u_{R0}, \, u_L(p),$ and $u_R(p)$ explicitly.
+
+(c) Define the spinor products $s(p_1, p_2)$ and $t(p_1, p_2),$ for $p_1, p_2$ lightlike, by
+$$s(p_1, p_2) = \bar{u}_R(p_1)u_L(p_2), \quad t(p_1, p_2) = \bar{u}_L(p_1)u_R(p_2).$$
+Using the explicit forms for the $u_\lambda$ given in part (b), compute the spinor products explicitly and show that $t(p_1, p_2) = (s(p_2, p_1))^*$ and $s(p_1, p_2) = -s(p_2, p_1).$ In addition, show that
+$$|s(p_1, p_2)|^2 = 2p_1 \cdot p_2.$$
+Thus the spinor products are the square roots of 4-vector dot products.
+
+\newpage
+\subsection{3.4}
+Majorana fermions. Recall from Eq. (3.40) that one can write a relativistic equation for a massless 2-component fermion field that transforms as the upper two components of a Dirac spinor $(\psi_L).$ Call such a 2-component field $\chi_a(x), \, a = 1, 2.$
+
+(a) Show that it is possible to write an equation for $\chi(x)$ as a massive field in the following way:
+$$i\sigma \cdot \partial \chi - im\sigma^2 \chi^* = 0.$$
+That is, show, first, that this equation is relativistically invariant and, second, that it implies the Klein-Gordon equation, $(\partial^2 + m^2)\chi = 0.$ This form of the fermion mass is called a Majorana mass term.
+
+(b) Does the Majorana equation follow from a Lagrangian? The mass term would seem to be the variation of $(\sigma^2)_{ab} \chi_a^* \chi_b^*$; however, since $\sigma^2$ is antisymmetric, this expression would vanish if $\chi(x)$ were an ordinary c-number field. When we go to quantum field theory, we know that $\chi(x)$ will become an anticommuting quantum field. Therefore, it makes sense to develop its classical theory by considering $\chi(x)$ as a classical anticommuting field, that is, as a field that takes as values Grassmann numbers which satisfy
+$$\alpha \beta = -\beta \alpha \quad \text{for any } \alpha, \beta.$$
+Note that this relation implies that $\alpha^2 = 0.$ A Grassmann field $\xi(x)$ can be expanded in a basis of functions as
+$$\xi(x) = \sum_n \alpha_n \phi_n(x),$$
+where the $\phi_n(x)$ are orthogonal c-number functions and the $\alpha_n$ are a set of independent Grassmann numbers. Define the complex conjugate of a product of Grassmann numbers to reverse the order:
+$$(\alpha \beta)^* \equiv \beta^* \alpha^* = -\alpha^* \beta^*.$$
+This rule imitates the Hermitian conjugation of quantum fields. Show that the classical action,
+$$S = \int d^4 x \left[ \chi^{\dagger} i \sigma \cdot \partial \chi + \frac{im}{2} (\chi^T \sigma^2 \chi - \chi^{\dagger} \sigma^2 \chi^*) \right],$$
+(where $\chi^{\dagger} = (\chi^*)^T$) is real ($S^* = S$), and that varying this $S$ with respect to $\chi$ and $\chi^*$ yields the Majorana equation.
+
+(c) Let us write a 4-component Dirac field as
+$$\psi(x) = \begin{pmatrix}
+\psi_L \\
+\psi_R
+\end{pmatrix},$$
+and recall that the lower components of $\psi$ transform in a way equivalent by a unitary transformation to the complex conjugate of the representation $\psi_L$. In this way, we can rewrite the 4-component Dirac field in terms of two 2-component spinors:
+$$\psi_L(x) = \chi_1(x), \quad \psi_R(x) = i\sigma^2 \chi_2^*(x).$$
+Rewrite the Dirac Lagrangian in terms of $\chi_1$ and $\chi_2$ and note the form of the mass term.
+
+(d) Show that the action of part (c) has a global symmetry. Compute the divergences of the currents
+$$J^\mu = \chi^{\dagger} \bar{\sigma}^\mu \chi, \quad J^\mu = \chi_1^{\dagger} \bar{\sigma}^\mu \chi_1 - \chi_2^{\dagger} \bar{\sigma}^\mu \chi_2,$$
+for the theories of parts (b) and (c), respectively, and relate your results to the symmetries of these theories. Construct a theory of $N$ free massive 2-component fermion fields with $O(N)$ symmetry (that is, the symmetry of rotations in an $N$-dimensional space).
+
+(e) Quantize the Majorana theory of parts (a) and (b). That is, promote $\chi(x)$ to a quantum field satisfying the canonical anticommutation relation
+$$\{ \chi_a(x), \chi_b^{\dagger}(y) \} = \delta_{ab} \delta^{(3)} (x - y),$$
+construct a Hermitian Hamiltonian, and find a representation of the canonical commutation relations that diagonalizes the Hamiltonian in terms of a set of creation and annihilation operators. (Hint: Compare $\chi(x)$ to the top two components of the quantized Dirac field.)
+
+\newpage
+\subsection{3.5}
+Supersymmetry. It is possible to write field theories with continuous symmetries linking fermions and bosons; such transformations are called supersymmetries.
+
+(a) The simplest example of a supersymmetric field theory is the theory of a free complex boson and a free Weyl fermion, written in the form
+$$\mathcal{L} = \partial_\mu \phi^* \partial^\mu \phi + \chi^{\dagger} i \bar{\sigma} \cdot \partial \chi + F^* F.$$
+Here $F$ is an auxiliary complex scalar field whose field equation is $F = 0$. Show that this Lagrangian is invariant (up to a total divergence) under the infinitesimal tranformation
+$$\delta \phi = -i \epsilon T \sigma^2 \chi,$$
+$$\delta \chi = \epsilon F + \sigma \cdot \partial \phi \sigma^2 \epsilon^*,$$
+$$\delta F = -i \epsilon^{\dagger} \bar{\sigma} \cdot \partial \chi,$$
+where the parameter $\epsilon_a$ is a 2-component spinor of Grassmann numbers.
+
+(b) Show that the term
+$$\Delta \mathcal{L} = [m \phi F + \frac{1}{2} im \chi^T \sigma^2 \chi] + (\text{complex conjugate})$$
+is also left invariant by the transformation given in part (a). Eliminate $F$ from the complete Lagrangian $\mathcal{L} + \Delta\mathcal{L}$ by solving its field equation, and show that the fermion and boson fields $\phi$ and $\chi$ are given the same mass.
+
+(c) It is possible to write supersymmetric nonlinear field equations by adding cubic and higher-order terms to the Lagrangian. Show that the following rather general field theory, containing the field $(\phi_i, \chi_i)$, $i = 1, \ldots, n$, is supersymmetric:
+
+$$\mathcal{L} = \partial_{\mu}\phi_i^*\partial^{\mu}\phi_i + \chi_i^i i\sigma \cdot \partial\chi_i + F_i^*F_i 
++ \left( F_i \frac{\partial W[\phi]}{\partial \phi_i} + \frac{i}{2} \frac{\partial^2 W[\phi]}{\partial \phi_i \partial \phi_j} \chi_i^T \sigma^2 \chi_j + c.c. \right),$$
+
+where $W[\phi]$ is an arbitrary function of the $\phi_i$, called the superpotential. For the simple case $n = 1$ and $W = g\phi^3/3$, write out the field equations for $\phi$ and $\chi$ (after elimination of $F$).
+
+可以写出具有联系费米子和玻色子的连续对称性的场论；这种变换被称为超对称性。
+超对称场论最简单的例子是自由复玻色子和自由Weyl费米子理论，拉氏量形式如下
+\subsubsection{解答}
+
+
+
+
+
+\newpage
+\subsection{3.6}
+Fierz transformations.
+Let $u_i, i = 1, \ldots, 4$, be four 4-component Dirac spinors. In the text, we proved the Fierz rearrangement formulae (3.78) and (3.79). The first of these formulae can be written in 4-component notation as
+
+$$\bar{u}_1 \gamma^\mu \left( \frac{1+\gamma^5}{2} \right) u_2 \bar{u}_3 \gamma_\mu \left( \frac{1+\gamma^5}{2} \right) u_4 = -\bar{u}_1 \gamma^\mu \left( \frac{1+\gamma^5}{2} \right) u_4 \bar{u}_3 \gamma_\mu \left( \frac{1+\gamma^5}{2} \right) u_2.$$
+
+In fact, there are similar rearrangement formulae for any product
+
+$$(\bar{u}_1 \Gamma^A u_2)(\bar{u}_3 \Gamma^B u_4),$$
+
+where $\Gamma^A, \Gamma^B$ are any of the 16 combinations of Dirac matrices listed in Section 3.4.
+
+(a) To begin, normalize the 16 matrices $\Gamma^A$ to the convention
+
+$$\text{tr} [\Gamma^A \Gamma^B] = 46^{AB}.$$
+
+This gives $\Gamma^A = \{1, \gamma^0, i \gamma^j, \ldots\}$; write all 16 elements of this set.
+
+(b) Write the general Fierz identity as an equation
+
+$$(\bar{u}_1 \Gamma^A u_2)(\bar{u}_3 \Gamma^B u_4) = \sum_{C,D} C^{AB} C D (\bar{u}_1 \Gamma^C u_4)(\bar{u}_3 \Gamma^D u_2),$$
+
+with unknown coefficients $C^{AB} C D$. Using the completeness of the 16 $\Gamma^A$ matrices, show that
+
+$$C^{AB} C D = \frac{1}{16} \text{tr} [\Gamma^C \Gamma^A \Gamma^D \Gamma^B].$$
+
+(c) Work out explicitly the Fierz transformation laws for the products $(\bar{u}_1 u_2)(\bar{u}_3 u_4)$ and $(\bar{u}_1 \gamma^\mu u_2)(\bar{u}_3 \gamma_\mu u_4)$.
+
+\newpage
+\subsection{3.7}
+This problem concerns the discrete symmetries $P, C,$ and $T$.
+
+(a) Compute the transformation properties under $P, C,$ and $T$ of the antisymmetric tensor fermion bilinears, $\bar{\psi} \sigma^{\mu \nu} \psi$, with $\sigma^{\mu \nu} = \frac{i}{2} [\gamma^\mu, \gamma^\nu]$. This completes the table of the transformation properties of bilinears at the end of the chapter.
+
+(b) Let $\phi(x)$ be a complex-valued Klein-Gordon field, such as we considered in Problem 2.2. Find unitary operators $P, C$ and an antiunitary operator $T$ (all defined in terms of their action on the annihilation operators $a_{\mathbf{p}}$ and $b_{\mathbf{p}}$ for the Klein-Gordon particles and antiparticles) that give the following tranformations of the Klein-Gordon field:
+
+$$P \phi(t, \mathbf{x}) P = \phi(t, -\mathbf{x});$$ $$T \phi(t, \mathbf{x}) T = \phi(-t, \mathbf{x});$$ $$C \phi(t, \mathbf{x}) C = \phi^{*}(t, \mathbf{x}).$$
+
+Find the transformation properties of the components of the current
+
+$$J^{\mu} = i(\phi^{*}\partial^{\mu}\phi - \partial^{\mu}\phi^{*}\phi)$$
+
+under $P$, $C$, and $T$.
+
+(c) Show that any Hermitian Lorentz-scalar local operator built from $\psi(x)$, $\phi(x)$, and their conjugates has $CPT = +1$.
+
+\newpage
+\subsection{3.8}
+Bound states. Two spin-$1/2$ particles can combine to a state of total spin either 0 or 1. The wavefunctions for these states are odd and even, respectively, under the interchange of the two spins.
+
+(a) Use this information to compute the quantum numbers under $P$ and $C$ of all electron-positron bound states with $S$, $P$, or $D$ wavefunctions.
+
+(b) Since the electron-photon coupling is given by the Hamiltonian
+
+$$\Delta H = \int d^{3}x eA_{\mu}j^{\mu},$$
+
+where $j^{\mu}$ is the electric current, electrodynamics is invariant to $P$ and $C$ if the components of the vector potential have the same $P$ and $C$ parity as the corresponding components of $j^{\mu}$. Show that this implies the following surprising fact: The spin-0 ground state of positronium can decay to 2 photons, but the spin-1 ground state must decay to 3 photons. Find the selection rules for the annihilation of higher positronium states, and for 1-photon transitions between positronium levels.

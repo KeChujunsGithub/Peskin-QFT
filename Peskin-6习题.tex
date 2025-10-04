@@ -1,0 +1,79 @@
+\section{习题6}
+
+\newpage
+\subsection{6.1}
+Rosenbluth formula. As discussed Section 6.2, the exact electromagnetic interaction vertex for a Dirac fermion can be written quite generally in terms of two form factors $F_1(q^2)$ and $F_2(q^2)$:
+
+$$\begin{array}{c}
+p' \\
+\quad \bigcirc \quad \bigcirc \\
+p \quad \bigcirc \quad \bigcirc \\
+q
+\end{array}
+= \bar{u}(p') \left[ \gamma^\mu F_1(q^2) + \frac{i\sigma^{\mu\nu} q_\nu}{2m} F_2(q^2) \right] u(p),$$
+
+where $q = p' - p$ and $\sigma^{\mu\nu} = \frac{1}{2} i [\gamma^\mu, \gamma^\nu]$. If the fermion is a strongly interacting particle such as the proton, the form factors reflect the structure that results from the strong interactions and so are not easy to compute from first principles. However, these form factors can be determined experimentally. Consider the scattering of an electron with energy $E \gg m_e$ from a proton initially at rest. Show that the above expression for the vertex leads to the following expression (the Rosenbluth formula) for the elastic scattering cross section, computed to leading order in $\alpha$ but to all orders in the strong interactions:
+
+$$\frac{d\sigma}{d \cos \theta} = \frac{\pi \alpha^2 \left[ (F_1^2 - \frac{q^2}{4m^2} F_2^2) \cos^2 \frac{\theta}{2} - \frac{q^2}{2m^2} (F_1 + F_2)^2 \sin^2 \frac{\theta}{2} \right]}{2E^2 \left[ 1 + \frac{2E}{m} \sin^2 \frac{\theta}{2} \right] \sin^4 \frac{\theta}{2}},$$
+
+where $\theta$ is the lab-frame scattering angle and $F_1$ and $F_2$ are to be evaluated at the $q^2$ associated with elastic scattering at this angle. By measuring $(d \sigma / d \cos \theta)$ as a function of angle, it is thus possible to extract $F_1$ and $F_2$. Note that when $F_1 = 1$ and $F_2 = 0$, the Rosenbluth formula reduces to the Mott formula (in the massless limit) for scattering off a point particle (see Problem 5.1).
+
+\newpage
+\subsection{6.2}
+Equivalent photon approximation. Consider the process in which electrons of very high energy scatter from a target. In leading order in $\alpha$, the electron is connected to the target by one photon propagator. If the initial and final energies of the electron are $E$ and $E'$, the photon will carry momentum $q$ such that $q^2 \approx -2EE'(1 - \cos \theta)$. In the limit of forward scattering, whatever the energy loss, the photon momentum approaches $q^2 = 0$; thus the reaction is highly peaked in the forward direction. It is tempting to guess that, in this limit, the virtual photon becomes a real photon. Let us investigate in what sense that is true.
+
+(a) The matrix element for the scattering process can be written as
+
+$$M = (-ie) \bar{u}(p') \gamma^\mu u(p) \frac{-ig_{\mu \nu}}{q^2} \hat{\mathcal{M}}^\nu(q),$$
+
+where $\hat{\mathcal{M}}^\nu$ represents the (in general, complicated) coupling of the virtual photon to the target. Let us analyze the structure of the piece $\bar{u}(p') \gamma^\mu u(p)$. Let $q = (q^0, \mathbf{q})$, and define $\tilde{q} = (q^0, -\mathbf{q})$. We can expand the spinor product as:
+
+$$\bar{u}(p') \gamma^\mu u(p) = A \cdot q^\mu + B \cdot \tilde{q}^\mu + C \cdot \epsilon_1^\mu + D \cdot \epsilon_2^\mu,$$
+
+where $A, B, C, D$ are functions of the scattering angle and energy loss and $\epsilon_i$ are two unit vectors transverse to $\mathbf{q}$. By dotting this expression with $q_\mu$, show that the coefficient $B$ is at most of order $q^2$. This will mean that we can ignore it in the rest of the analysis. The coefficient $A$ is large, but it is also irrelevant, since, by the Ward identity, $q^\mu \hat{\mathcal{M}}_\mu = 0$.
+
+(b) Working in the frame where $p = (E, 0, 0, E)$, compute explicitly
+
+$$\bar{u}(p') \gamma \cdot \epsilon_i u(p)$$
+
+using massless electrons, $u(p)$ and $u(p')$ spinors of definite helicity, and $\epsilon_1, \epsilon_2$ unit vectors parallel and perpendicular to the plane of scattering. We need this quantity only for scattering near the forward direction, and we need only the term of order $\theta$. Note, however, that for $\epsilon$ in the plane of scattering, the small $\hat{\mathbf{\delta}}$ component of $\epsilon$ also gives a term of order $\theta$ which must be taken into account.
+
+(c) Now write the expression for the electron scattering cross section, in terms of $|\hat{\mathcal{M}}^\mu|^2$ and the integral over phase space on the target side. This expression must be integrated over the final electron momentum $p'$. The integral over $p'^3$ is an integral over the energy loss of the electron. Show that the integral over $p'_\perp$ diverges logarithmically as $p'_\perp$ or $\theta \to 0$.
+
+(d) The divergence as $\theta \to 0$ appears because we have ignored the electron mass in too many places. Show that reintroducing the electron mass in the expression for $q^2$,
+
+$$q^2 = -2(EE' - \mathbf{p}\mathbf{p'} \cos \theta) + 2m^2,$$
+
+cuts off the divergence and yields a factor of $\log(s/m^2)$ in its place.
+
+(e) Assembling all the factors, and assuming that the target cross sections are independent of the photon polarization, show that the largest part of the electromagnetic scattering cross section is given by considering the electron to be the source of a beam of real photons with energy distribution ($x = E_{\gamma}/E$):
+
+$$N_{\gamma}(x)dx = \frac{dx}{x} \frac{\alpha}{2\pi} \left[1 + (1 - x)^2\right] \log \left( \frac{s}{m^2} \right).$$
+
+This is the Weizsacker-Williams equivalent photon approximation. This phenomenon allows us, for example, to study photon-photon scattering using $e^{+} e^{-}$ collisions. Notice that the distribution we have found here is the same one that appeared in Problem 5.5 when we considered soft photon emission before electron scattering. It should be clear that a parallel general derivation can be constructed for that case.
+
+\newpage
+\subsection{6.3}
+Exotic contributions to $g - 2$. Any particle that couples to the electron can produce a correction to the electron-photon form factors and, in particular, a correction to $g - 2$. Because the electron $g - 2$ agrees with QED to high accuracy, these corrections allow us to constrain the properties of hypothetical new particles.
+
+(a) The unified theory of weak and electromagnetic interactions contains a scalar particle $h$ called the Higgs boson, which couples to the electron according to
+
+$$H_{int} = \int d^3 x \frac{\lambda}{\sqrt{2}} h  \bar{\psi} \psi.$$
+
+Compute the contribution of a virtual Higgs boson to the electron ($g - 2$), in terms of $\lambda$ and the mass $m_h$ of the Higgs boson.
+
+(b) QED accounts extremely well for the electron's anomalous magnetic moment. If $a = (g - 2)/2$,
+
+$$|a_{\text{expt.}} - a_{\text{QED}}| < 1 \times 10^{-10}.$$
+
+What limits does this place on $\lambda$ and $m_h$? In the simplest version of the electroweak theory, $\lambda = 3 \times 10^{-6}$ and $m_h > 60$ GeV. Show that these values are not excluded. The coupling of the Higgs boson to the muon is larger by a factor $(m_{\mu}/m_e)$: $\lambda = 6 \times 10^{-4}$. Thus, although our experimental knowledge of the muon anomalous magnetic moment is not as precise,
+
+$$|a_{\text{expt.}} - a_{\text{QED}}| < 3 \times 10^{-8},$$
+
+one can still obtain a stronger limit on $m_h$. Is it strong enough?
+
+(c) Some more complex versions of this theory contain a pseudoscalar particle called the axion, which couples to the electron according to
+
+$$H_{int} = \int d^3 x \frac{i\lambda}{\sqrt{2}} a  \bar{\psi} \gamma^5 \psi.$$
+
+The axion may be as light as the electron, or lighter, and may couple more strongly than the Higgs boson. Compute the contribution of a virtual axion to the $g - 2$ of the electron, and work out the excluded values of $\lambda$ and $m_a$.
